@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-VAMI960210MOCRRV05
+VAMI960210MOCRRV05
